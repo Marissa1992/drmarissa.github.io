@@ -23,10 +23,10 @@ export const CLINIC = {
   },
 
   whatsapp: {
-    raw: '+919447711755',
-    display: '+91 94477 11755',
+    raw: '+917012117198',
+    display: '+91 70121 17198',
     defaultGreeting: 'Hello Doctor, I would like to book an appointment.',
-    chatUrl: 'https://wa.me/919447711755?text=Hello%20Doctor%2C%20I%20would%20like%20to%20book%20an%20appointment.',
+    chatUrl: 'https://wa.me/917012117198?text=Hello%20Doctor%2C%20I%20would%20like%20to%20book%20an%20appointment.',
   },
 
   bookingUrl: 'https://calendar.app.google/VuEjqb3kxG4P2peT6',
@@ -97,6 +97,6 @@ export const CLINIC = {
  */
 export function getConditionWhatsAppUrl(conditionName: string): string {
   const text = encodeURIComponent(`Hello Doctor, I would like to book an appointment for ${conditionName}.`);
-  return `https://wa.me/919447711755?text=${text}`;
+  return `https://wa.me/917012117198?text=${text}`;
 }
 
