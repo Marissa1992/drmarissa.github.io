@@ -233,7 +233,7 @@ For other vestibular conditions, we provide tailored medical management and guid
 
 Ear infections are exceptionally common in children. In fact, clinical studies indicate that more than 80% of children experience at least one episode of acute otitis media (middle ear infection) before their third birthday.
 
-For parents in Thiruvananthapuram, understanding why children are prone to these infections and knowing when an ENT specialist's opinion is needed can bring immense peace of mind.
+For parents in Thiruvananthapuram, understanding why children are prone to these infections and knowing when an ENT specialist's opinion is needed can bring immense peace of mind. Our clinic offers dedicated [Paediatric ENT care in Thiruvananthapuram](/services/pediatric-ent) for infants, toddlers, and young children.
 
 ---
 
